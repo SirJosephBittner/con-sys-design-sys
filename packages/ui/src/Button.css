@@ -1,0 +1,61 @@
+.ds-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.ds-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.ds-button:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
+/* Sizes */
+.ds-button--sm {
+  font-size: var(--font-size-sm);
+  padding: var(--space-1) var(--space-3);
+}
+
+.ds-button--md {
+  font-size: var(--font-size-md);
+  padding: var(--space-2) var(--space-4);
+}
+
+.ds-button--lg {
+  font-size: var(--font-size-lg);
+  padding: var(--space-3) var(--space-6);
+}
+
+/* Variants */
+.ds-button--primary {
+  background-color: var(--color-brand-500);
+  color: var(--color-neutral-0);
+}
+.ds-button--primary:hover:not(:disabled) {
+  background-color: var(--color-brand-600);
+}
+
+.ds-button--secondary {
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-900);
+}
+.ds-button--secondary:hover:not(:disabled) {
+  background-color: var(--color-neutral-300);
+}
+
+.ds-button--danger {
+  background-color: var(--color-danger-500);
+  color: var(--color-neutral-0);
+}
+.ds-button--danger:hover:not(:disabled) {
+  background-color: var(--color-danger-600);
+}

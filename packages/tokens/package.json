@@ -1,0 +1,15 @@
+{
+  "name": "@design-system/tokens",
+  "version": "0.1.0",
+  "private": false,
+  "main": "dist/tokens.js",
+  "files": ["dist"],
+  "scripts": {
+    "build": "style-dictionary build --config style-dictionary.config.js",
+    "dev": "style-dictionary build --config style-dictionary.config.js --watch",
+    "lint": "echo \"no lint configured for tokens\""
+  },
+  "devDependencies": {
+    "style-dictionary": "^4.0.0"
+  }
+}
